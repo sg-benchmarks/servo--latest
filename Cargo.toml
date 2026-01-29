@@ -125,7 +125,7 @@ net_traits = { path = "components/shared/net" }
 nix = "0.30"
 nom = "8.0.0"
 nom-rfc8288 = "0.4.0"
-num-bigint-dig = "0.8"
+num-bigint-dig = "0.9"
 num-derive = "0.4.2"
 num-traits = "0.2"
 num_cpus = "1.17.0"
